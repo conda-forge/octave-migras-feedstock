@@ -1,6 +1,6 @@
 context:
   name: migras
-  version: "2.0.2"
+  version: "2.3.0"
 
 package:
   name: octave-${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/econcz/${{ name }}/releases/download/v${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 9ec86accdbc1f885a46d8da8c7655cd78c3de09efd430949154eed0257881161
+  sha256: 51f98035e842f8a2f2f3fc17c0a0da7c8ee48bdbab1a7f9b602a8801e2cd1768
   target_directory: ${{ name }}
 
 build:
